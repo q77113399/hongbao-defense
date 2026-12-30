@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#b3122a"/>
+  <rect x="14" y="10" width="36" height="46" rx="6" fill="#e23b4a"/>
+  <path d="M14 22h36v8H14z" fill="#f0c14b"/>
+  <circle cx="32" cy="26" r="7" fill="#f6d56a"/>
+  <text x="32" y="30" text-anchor="middle" font-size="9" font-family="sans-serif" fill="#8a1a12">福</text>
+</svg>
